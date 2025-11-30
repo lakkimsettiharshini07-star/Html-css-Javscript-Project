@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Online Test</title>
+
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      background:#e7fdec;
+      margin:0; 
+      padding:0; 
+    }
+
+    h1{
+      text-align: center;
+      margin:0;
+      padding:0;
+      font-style: italic;
+    }
+
+    .container { 
+      width:90%;
+      max-width:900px;
+      margin:40px auto; 
+      background:#fff;
+      padding:20px;
+      border-radius:8px;
+      box-shadow:0 4px 14px rgba(0,0,0,0.06);
+    }
+
+    .btn {
+      padding:10px 16px; 
+      background:#08c569; 
+      color:#fff; 
+      border:none; 
+      border-radius: 10px;
+      cursor:pointer;
+    }
+
+    .btn:disabled { 
+      background:#08c569; 
+      cursor:not-allowed; 
+    }
+
+    #testPage, #resultPage {
+      display:none; 
+    }
+
+    .optionDiv { 
+      padding:10px;
+      border:1px solid #e0e0e0;
+      border-radius:6px;
+      margin:8px 0; 
+      cursor:pointer;
+    }
+
+    .optionDiv:hover { 
+      background:#f0f8ff;
+    }
+
+    .small { 
+      font-size:0.9rem; 
+      color:#666; 
+    }
+
+    /* Center the topbar heading perfectly */
+    .topbar {
+      position: relative;
+      text-align: center;
+      padding-bottom: 10px;
+    }
+
+    /* Loading text stays on the right */
+    #loading {
+      position: absolute;
+      right: 0;
+      top: 0;
+      font-size: 0.9rem;
+      color:#666;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- LANDING PAGE -->
+  <div class="container" id="landingPage">
+    <div class="topbar">
+      <h1>Frontend Engineering Online Test</h1>
+      <h3>Topics: HTML,CSS,Javascript</h3>
+      <div id="loading" class="small"></div>
+    </div>
+
+    <h2>Instructions</h2>
+    <p>
+      1. Read each question carefully before selecting an answer.<br>
+      2. Choose the most appropriate option from the given choices.<br>
+      3. All questions are compulsory.<br>
+      4. Once you select an answer, review it before final submission.<br>
+      5. No negative marking.<br>
+      6. Maintain fairness — do not use external help or digital tools unless permitted.
+    </p>
+
+    <button id="startBtn" class="btn" disabled>Start Test</button>
+  </div>
+
+
+  <!-- TEST PAGE -->
+  <div class="container" id="testPage">
+    <div class="topbar">
+      <strong id="qNo">Question 1/15</strong>
+      <div id="loading"></div>
+    </div>
+
+    <p id="question" style="font-size:1.1rem; font-weight:600;"></p>
+
+    <div id="options"></div>
+
+    <div style="margin-top:14px;">
+      <button class="btn" id="prevBtn">Previous</button>
+      <button class="btn" id="nextBtn">Next</button>
+      <button class="btn" id="submitBtn">Submit Test</button>
+    </div>
+  </div>
+
+
+  <!-- RESULT PAGE -->
+  <div class="container" id="resultPage">
+    <h2>Result</h2>
+    <p id="score"></p>
+    <p id="correct"></p>
+    <p id="incorrect"></p>
+
+    <button class="btn" id="retakeBtn">Retake</button>
+  </div>
+
+  <script src="1.js"></script>
+
+</body>
+</html>
